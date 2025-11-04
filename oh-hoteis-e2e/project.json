@@ -1,0 +1,10 @@
+{
+  "name": "oh-hoteis-e2e",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "oh-hoteis-e2e/src",
+  "tags": [],
+  "implicitDependencies": ["oh-hoteis"],
+  "// targets": "to see all targets run: nx show project oh-hoteis-e2e --web",
+  "targets": {}
+}

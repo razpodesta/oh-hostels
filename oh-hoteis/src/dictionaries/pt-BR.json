@@ -1,0 +1,17 @@
+{
+  "header": {
+    "rooms": "Quartos",
+    "location": "Localização",
+    "information": "Informações",
+    "book_now": "Reservar Agora"
+  },
+  "hero": {
+    "tagline_line1": "Desfrute da comodidade",
+    "tagline_line2": "de hospedar frente mar",
+    "sub_tagline": "Pousada em Florianópolis - Santa Catarina"
+  },
+  "footer": {
+    "rights_reserved": "Todos os direitos reservados.",
+    "created_with": "Criado com Cliic"
+  }
+}

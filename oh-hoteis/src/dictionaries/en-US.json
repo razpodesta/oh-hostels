@@ -1,0 +1,17 @@
+{
+  "header": {
+    "rooms": "Rooms",
+    "location": "Location",
+    "information": "Information",
+    "book_now": "Book Now"
+  },
+  "hero": {
+    "tagline_line1": "Enjoy the convenience",
+    "tagline_line2": "of staying beachfront",
+    "sub_tagline": "Guesthouse in Florianópolis - Santa Catarina"
+  },
+  "footer": {
+    "rights_reserved": "All rights reserved.",
+    "created_with": "Created with Cliic"
+  }
+}

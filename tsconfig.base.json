@@ -1,0 +1,33 @@
+// RUTA: tsconfig.base.json
+
+{
+  "compilerOptions": {
+    "composite": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": true,
+    "importHelpers": true,
+    "isolatedModules": true,
+    "lib": ["es2022"],
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "noEmitOnError": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "es2022",
+    "customConditions": ["@oh-hoteis/source"],
+
+    // --- INICIO DE LA CORRECCIÓN ---
+    // Definimos la ruta base para todo el monorepo.
+    "baseUrl": ".",
+    // Definimos los alias de ruta. Ahora '@/' puede resolver tanto
+    // desde la raíz como desde la carpeta 'src' de la app.
+    "paths": {
+      "@/*": ["*", "oh-hoteis/src/*"]
+    }
+    // --- FIN DE LA CORRECCIÓN ---
+  }
+}

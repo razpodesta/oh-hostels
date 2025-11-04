@@ -1,0 +1,61 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "preserve",
+    "strict": true,
+    "noEmit": true,
+    "emitDeclarationOnly": false,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "types": [
+      "jest",
+      "node"
+    ],
+    // --- INICIO DE LA CORRECCIÓN ---
+    // Le dice a TypeScript que la ruta base para las importaciones es el directorio raíz del proyecto (donde está este tsconfig.json).
+    "baseUrl": ".",
+    // Mapea el alias '@/' a la carpeta 'src/'. Ahora, '@/' es un atajo para 'src/'.
+    "paths": {
+      "@/*": [
+        "src/*"
+      ]
+    }
+    // --- FIN DE LA CORRECCIÓN ---
+  },
+  "include": [
+    "**/*.js",
+    "**/*.jsx",
+    "**/*.ts",
+    "**/*.tsx",
+    "../dist/oh-hoteis/.next/types/**/*.ts",
+    "../i18n.config.ts",
+    "../oh-hoteis/.next/types/**/*.ts",
+    "next-env.d.ts",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "jest.config.ts",
+    "**/*.spec.ts",
+    "**/*.test.ts",
+    "src/**/*.spec.ts",
+    "src/**/*.test.ts"
+  ]
+}

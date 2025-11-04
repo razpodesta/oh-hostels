@@ -1,0 +1,35 @@
+/* RUTA: oh-hoteis/src/app/global.css */
+
+/* 1. Directivas base de Tailwind CSS. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 2. Estilos base y configuración del tema. */
+@layer base {
+  html {
+    /* Habilita el desplazamiento suave al hacer clic en enlaces de ancla. */
+    scroll-behavior: smooth;
+    /* Mejora el renderizado de fuentes en la mayoría de los navegadores. */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* 3. Estilos base para el <body>, núcleo del theming claro/oscuro. */
+  body {
+    /*
+      - Aplica los colores de fondo y texto definidos en tailwind.config.js.
+      - Esto permite que el cambio de tema (claro/oscuro) funcione automáticamente.
+      - Se añade una transición suave para que el cambio de tema no sea abrupto.
+    */
+    @apply bg-background text-foreground transition-colors duration-300;
+  }
+
+  /*
+    4. Mejora de Accesibilidad: Anillo de enfoque global.
+    Asegura que los usuarios que navegan con teclado siempre vean un indicador claro.
+  */
+  :focus-visible {
+    @apply outline-none ring-2 ring-offset-2 ring-primary ring-offset-background;
+  }
+}
